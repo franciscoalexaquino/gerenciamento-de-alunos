@@ -1,0 +1,49 @@
+  "period": 2,
+  "year": 2025,
+  "students": [
+    {
+      "name": "ANA BEATRIZ DA SILVA MARACO",
+      "grades": {
+        "ARTE": 10.0,
+        "BIOLOGIA": 8.5,
+        "EDUCAÇÃO FÍSICA": 10.0,
+        "FILOSOFIA": 8.8,
+        "FÍSICA": 0.0,
+        "GEOGRAFIA": 8.0,
+        "HISTÓRIA": 10.0,
+        "INGLÊS": 10.0,
+        "LÍNGUA PORTUGUESA": 9.6,
+        "MATEMÁTICA": 8.8,
+        "QUÍMICA": 7.3,
+        "REDAÇÃO": 8.0,
+        "SOCIOLOGIA": 9.8,
+        "FC": 8.8,
+        "EO": 0.0
+      },
+      "absences": {
+        "ARTE": 0.0,
+        "BIOLOGIA": 0.0,
+        "EDUCAÇÃO FÍSICA": 0.0,
+        "FILOSOFIA": 0.0,
+        "FÍSICA": 0.0,
+        "GEOGRAFIA": 2.0,
+        "HISTÓRIA": 1.0,
+        "INGLÊS": 0.0,
+        "LÍNGUA PORTUGUESA": 0.0,
+        "MATEMÁTICA": 2.0,
+        "QUÍMICA": 1.0,
+        "REDAÇÃO": 0.0,
+        "SOCIOLOGIA": 0.0,
+        "FC": 0.0,
+        "EO": 0.0
+      },
+      "total_absences": 0.0,
+      "average": 9.0
+    },
+    {
+      "name": "ANTONIO CRISTIANO DA SILVA ARAUJO",
+      "grades": {
+        "ARTE": 0.0,
+        "BIOLOGIA": 7.0,
+        "EDUCAÇÃO FÍSICA": 6.5,
+        "FILOSOFIA": 9.0,
