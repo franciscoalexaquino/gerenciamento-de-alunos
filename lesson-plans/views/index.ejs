@@ -1,0 +1,35 @@
+<section class="toolbar">
+  <form class="search" method="get" action="/">
+    <input type="search" name="q" placeholder="Buscar por título, assunto, objetivos" value="<%= q || '' %>" />
+    <input type="text" name="tag" placeholder="Filtrar por tag" value="<%= tag || '' %>" />
+    <button class="btn" type="submit">Buscar</button>
+  </form>
+</section>
+
+<section>
+  <% if (!plans.length) { %>
+    <p>Nenhum plano encontrado.</p>
+  <% } else { %>
+    <ul class="list">
+      <% plans.forEach(p => { %>
+        <li class="card">
+          <div class="card-header">
+            <a class="title" href="/plans/<%= p.id %>"><%= p.title %></a>
+            <% if (p.date) { %><span class="muted"><%= p.date %></span><% } %>
+          </div>
+          <div class="card-body">
+            <% if (p.subject) { %><span class="badge"><%= p.subject %></span><% } %>
+            <% if (p.grade_level) { %><span class="badge"><%= p.grade_level %></span><% } %>
+            <% if (p.tags) { %>
+              <span class="tags">
+                <% p.tags.split(',').map(t => t.trim()).filter(Boolean).forEach(t => { %>
+                  <span class="tag">#<%= t %></span>
+                <% }) %>
+              </span>
+            <% } %>
+          </div>
+        </li>
+      <% }) %>
+    </ul>
+  <% } %>
+</section>
