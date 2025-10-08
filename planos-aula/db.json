@@ -1,0 +1,82 @@
+{
+  "planos": [
+    {
+      "id": "1",
+      "titulo": "Introdução à Álgebra Linear",
+      "disciplina": "Matemática",
+      "serie": "1º Ano EM",
+      "duracao": 50,
+      "objetivos": [
+        "Compreender os conceitos básicos de vetores",
+        "Realizar operações com vetores no plano cartesiano",
+        "Aplicar conceitos em problemas práticos"
+      ],
+      "conteudo": "Nesta aula, os alunos serão introduzidos aos conceitos fundamentais da álgebra linear, começando com a definição de vetores e suas propriedades básicas. Abordaremos a representação geométrica de vetores no plano cartesiano e as operações básicas como adição, subtração e multiplicação por escalar.",
+      "metodologia": "A aula será conduzida de forma expositiva-dialogada, com uso de recursos visuais para demonstrar os conceitos. Os alunos participarão de exercícios práticos em duplas e haverá resolução de problemas no quadro com participação ativa da turma.",
+      "recursos": [
+        "Quadro branco",
+        "Projetor",
+        "Software GeoGebra",
+        "Lista de exercícios"
+      ],
+      "avaliacao": "Avaliação formativa através da participação nas atividades práticas e resolução de exercícios. Será observada a compreensão dos conceitos através das respostas dos alunos durante a aula.",
+      "observacoes": "Importante verificar se todos os alunos têm conhecimento prévio de plano cartesiano.",
+      "dataCriacao": "2024-01-15T10:00:00.000Z",
+      "dataUltimaEdicao": "2024-01-15T10:00:00.000Z",
+      "status": "finalizado",
+      "tags": ["álgebra", "vetores", "matemática básica"]
+    },
+    {
+      "id": "2",
+      "titulo": "Revolução Industrial",
+      "disciplina": "História",
+      "serie": "8º Ano EF",
+      "duracao": 45,
+      "objetivos": [
+        "Identificar as principais causas da Revolução Industrial",
+        "Analisar as transformações sociais e econômicas do período",
+        "Relacionar a Revolução Industrial com o mundo contemporâneo"
+      ],
+      "conteudo": "Estudo das transformações ocorridas na Europa entre os séculos XVIII e XIX, com foco nas mudanças tecnológicas, sociais e econômicas. Análise das condições que permitiram o surgimento da indústria moderna e seus impactos na sociedade.",
+      "metodologia": "Aula expositiva com uso de imagens e vídeos históricos. Discussão em grupos sobre os impactos da industrialização. Análise de fontes históricas primárias.",
+      "recursos": [
+        "Projetor",
+        "Vídeos documentários",
+        "Imagens históricas",
+        "Textos de época"
+      ],
+      "avaliacao": "Participação nas discussões em grupo e elaboração de um resumo sobre os principais impactos da Revolução Industrial.",
+      "observacoes": "",
+      "dataCriacao": "2024-01-14T14:30:00.000Z",
+      "dataUltimaEdicao": "2024-01-14T14:30:00.000Z",
+      "status": "aplicado",
+      "tags": ["revolução", "indústria", "século XVIII"]
+    },
+    {
+      "id": "3",
+      "titulo": "Fotossíntese e Respiração Celular",
+      "disciplina": "Biologia",
+      "serie": "1º Ano EM",
+      "duracao": 50,
+      "objetivos": [
+        "Compreender o processo de fotossíntese",
+        "Diferenciar fotossíntese de respiração celular",
+        "Identificar a importância desses processos para a vida"
+      ],
+      "conteudo": "Estudo detalhado dos processos de fotossíntese e respiração celular, suas etapas, locais de ocorrência e importância para os seres vivos. Análise das equações químicas envolvidas e da relação entre esses processos.",
+      "metodologia": "Aula prática no laboratório com observação de células vegetais ao microscópio. Experimentos simples para demonstrar a liberação de oxigênio na fotossíntese.",
+      "recursos": [
+        "Microscópios",
+        "Lâminas preparadas",
+        "Plantas aquáticas",
+        "Material de laboratório"
+      ],
+      "avaliacao": "Relatório da aula prática e questionário sobre os processos estudados.",
+      "observacoes": "Verificar se o laboratório está disponível e se há material suficiente para todos os alunos.",
+      "dataCriacao": "2024-01-13T09:15:00.000Z",
+      "dataUltimaEdicao": "2024-01-15T11:20:00.000Z",
+      "status": "rascunho",
+      "tags": ["fotossíntese", "respiração", "célula", "laboratório"]
+    }
+  ]
+}
