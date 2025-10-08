@@ -1,0 +1,53 @@
+<article class="detail">
+  <header class="detail-header">
+    <h2><%= plan.title %></h2>
+    <div class="meta">
+      <% if (plan.subject) { %><span class="badge"><%= plan.subject %></span><% } %>
+      <% if (plan.grade_level) { %><span class="badge"><%= plan.grade_level %></span><% } %>
+      <% if (plan.date) { %><span class="muted"><%= plan.date %></span><% } %>
+    </div>
+    <% if (plan.tags) { %>
+      <div class="tags">
+        <% plan.tags.split(',').map(t => t.trim()).filter(Boolean).forEach(t => { %>
+          <span class="tag">#<%= t %></span>
+        <% }) %>
+      </div>
+    <% } %>
+  </header>
+
+  <% if (plan.objectives) { %>
+    <section>
+      <h3>Objetivos</h3>
+      <div class="content"><%- plan.objectives %></div>
+    </section>
+  <% } %>
+
+  <% if (plan.materials) { %>
+    <section>
+      <h3>Materiais</h3>
+      <div class="content"><%- plan.materials %></div>
+    </section>
+  <% } %>
+
+  <% if (plan.activities) { %>
+    <section>
+      <h3>Atividades</h3>
+      <div class="content"><%- plan.activities %></div>
+    </section>
+  <% } %>
+
+  <% if (plan.assessment) { %>
+    <section>
+      <h3>Avaliação</h3>
+      <div class="content"><%- plan.assessment %></div>
+    </section>
+  <% } %>
+
+  <footer class="actions">
+    <a class="btn" href="/plans/<%= plan.id %>/edit">Editar</a>
+    <form method="post" action="/plans/<%= plan.id %>?_method=DELETE" onsubmit="return confirmDelete()" style="display:inline">
+      <button class="btn danger" type="submit">Excluir</button>
+    </form>
+    <a class="btn secondary" href="/">Voltar</a>
+  </footer>
+</article>

@@ -1,0 +1,57 @@
+<% const isEdit = !!(plan && plan.id); %>
+
+<form class="form" method="post" action="<%= isEdit ? ('/plans/' + plan.id + '?_method=PUT') : '/plans' %>">
+  <div class="field">
+    <label for="title">Título *</label>
+    <input id="title" name="title" required value="<%= plan ? plan.title : '' %>" />
+    <% if (errors && errors.title) { %>
+      <small class="error"><%= errors.title %></small>
+    <% } %>
+  </div>
+
+  <div class="grid">
+    <div class="field">
+      <label for="subject">Assunto</label>
+      <input id="subject" name="subject" value="<%= plan ? plan.subject : '' %>" />
+    </div>
+    <div class="field">
+      <label for="grade_level">Ano/Série</label>
+      <input id="grade_level" name="grade_level" value="<%= plan ? plan.grade_level : '' %>" />
+    </div>
+    <div class="field">
+      <label for="date">Data</label>
+      <input type="date" id="date" name="date" value="<%= plan ? plan.date : '' %>" />
+    </div>
+    <div class="field">
+      <label for="duration_minutes">Duração (min)</label>
+      <input type="number" id="duration_minutes" name="duration_minutes" min="0" value="<%= plan ? plan.duration_minutes : '' %>" />
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="objectives">Objetivos</label>
+    <textarea id="objectives" name="objectives" rows="4"><%= plan ? plan.objectives : '' %></textarea>
+  </div>
+  <div class="field">
+    <label for="materials">Materiais</label>
+    <textarea id="materials" name="materials" rows="3"><%= plan ? plan.materials : '' %></textarea>
+  </div>
+  <div class="field">
+    <label for="activities">Atividades</label>
+    <textarea id="activities" name="activities" rows="5"><%= plan ? plan.activities : '' %></textarea>
+  </div>
+  <div class="field">
+    <label for="assessment">Avaliação</label>
+    <textarea id="assessment" name="assessment" rows="3"><%= plan ? plan.assessment : '' %></textarea>
+  </div>
+
+  <div class="field">
+    <label for="tags">Tags (separadas por vírgula)</label>
+    <input id="tags" name="tags" value="<%= plan ? plan.tags : '' %>" />
+  </div>
+
+  <div class="actions">
+    <a class="btn secondary" href="/">Cancelar</a>
+    <button class="btn" type="submit"><%= isEdit ? 'Salvar alterações' : 'Criar plano' %></button>
+  </div>
+</form>
