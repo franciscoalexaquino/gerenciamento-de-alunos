@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gerenciador de Planos de Aula</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Gerenciador de Planos de Aula</h1>
+    </header>
+    <main>
+      <section class="filters">
+        <input id="search" placeholder="Buscar por título, objetivos, etc." />
+        <input id="subject" placeholder="Disciplina" />
+        <input id="grade" placeholder="Série/Ano" />
+        <input id="date" type="date" />
+        <button id="apply-filters">Filtrar</button>
+        <button id="clear-filters">Limpar</button>
+      </section>
+
+      <section class="form-section">
+        <h2 id="form-title">Novo Plano</h2>
+        <form id="plan-form">
+          <input type="hidden" id="plan-id" />
+          <div class="grid">
+            <label>Título<input id="title" required /></label>
+            <label>Disciplina<input id="f-subject" required /></label>
+            <label>Série/Ano<input id="f-grade" required /></label>
+            <label>Duração (min) <input id="duration" type="number" min="1" required /></label>
+            <label>Data <input id="f-date" type="date" /></label>
+          </div>
+          <label>Objetivos<textarea id="objectives" required></textarea></label>
+          <label>Atividades<textarea id="activities" required></textarea></label>
+          <label>Materiais<textarea id="materials" required></textarea></label>
+          <label>Avaliação<textarea id="assessment" required></textarea></label>
+          <div class="actions">
+            <button type="submit" id="save-btn">Salvar</button>
+            <button type="button" id="cancel-edit" class="secondary">Cancelar</button>
+          </div>
+        </form>
+      </section>
+
+      <section>
+        <h2>Planos</h2>
+        <table id="plans-table">
+          <thead>
+            <tr>
+              <th>Título</th>
+              <th>Disciplina</th>
+              <th>Série</th>
+              <th>Duração</th>
+              <th>Data</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+    <script src="/main.js" type="module"></script>
+  </body>
+  </html>
+
